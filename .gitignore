@@ -1,0 +1,20 @@
+node_modules/
+/test-results/
+/playwright-report/
+/playwright/.cache/
+allure-results/
+allure-report/
+.env
+.DS_Store
+
+# Temporary files and crash reports from Playwright or tools
+*.html
+*.png
+*.jpg
+*.jpeg
+*.js.map
+
+# Keep the project config, but ignore temp scripts
+tmp_*.js
+
+.vscode/

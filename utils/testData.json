@@ -1,0 +1,12 @@
+{
+  "search": {
+    "validProduct1": "Teclado Mecánico",
+    "validProduct2": "Mouse Inalámbrico",
+    "genericProduct": "Cable HDMI",
+    "invalidTerm": "asdfghjkl1234567890qwertyuiop"
+  },
+  "filters": {
+    "category": "Laptop Gamer",
+    "brandToTry": "ASUS"
+  }
+}
